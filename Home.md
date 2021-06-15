@@ -1,6 +1,6 @@
-# Examples
+## Transformation Examples
 
-## Dashes
+### Dashes
 
 #### Replace two dashes with an en dash
 `--` → `–`
@@ -11,7 +11,11 @@
 #### Replace spaced dash with an em dash, `replaceSpacedDashesWithEmDash` (disabled by default)
 `Please call my lawyer - Richard Smith` → `Please call my lawyer—Richard Smith`
 
-## Ellipsis
+
+***
+
+
+### Ellipsis
 
 #### Replace multiple periods with a single ellipsis
 `Sentence ... another sentence` → `Sentence … another sentence` (3 or more periods)  
@@ -30,3 +34,9 @@
 `We sell apples, oranges,…, pens.` → `We sell apples, oranges, …, pens.`  
 `We sell apples, oranges,… , pens.` → `We sell apples, oranges, …, pens.`  
 `We sell apples, oranges, … , pens.` → `We sell apples, oranges, …, pens.`  
+
+
+***
+
+
+### Single Quotes
