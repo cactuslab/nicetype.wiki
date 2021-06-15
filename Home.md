@@ -30,10 +30,10 @@
 `Sentence ending.….....` → `Sentence ending…`  
 
 #### Fix spacing when ellipsis is used around commas
-`We sell apples, oranges, …, pens.` → `We sell apples, oranges, …, pens.`  
-`We sell apples, oranges,…, pens.` → `We sell apples, oranges, …, pens.`  
-`We sell apples, oranges,… , pens.` → `We sell apples, oranges, …, pens.`  
-`We sell apples, oranges, … , pens.` → `We sell apples, oranges, …, pens.`  
+`We sell apples, oranges, …, bananas.` → `We sell apples, oranges, …, bananas.`  
+`We sell apples, oranges,…, bananas.` → `We sell apples, oranges, …, bananas.`  
+`We sell apples, oranges,… , bananas.` → `We sell apples, oranges, …, bananas.`  
+`We sell apples, oranges, … , bananas.` → `We sell apples, oranges, …, bananas.`  
 
 
 ***
@@ -45,13 +45,12 @@
 `Fish 'n' Chips` → `Fish ’n’ Chips`
 
 #### Contracted word beginnings
+> `cause`, `em`, `mid`, `midst`, `mongst`, `prentice`, `round`, `sblood`, `ssdeath`, `sfoot`, `sheart`, `shun`, `slid`, `slife`, `slight`, `snails`, `strewth`, `til`, `tis`, `twas`, `tween`, `twere`, `twill`, `twixt`, `twould`
+
 `'cause` → `’cause`
 `'til` → `’til`
 
-##### Word list
-`cause`, `em`, `mid`, `midst`, `mongst`, `prentice`, `round`, `sblood`, `ssdeath`, `sfoot`, `sheart`, `shun`, `slid`, `slife`, `slight`, `snails`, `strewth`, `til`, `tis`, `twas`, `tween`, `twere`, `twill`, `twixt`, `twould`
-
-#### Common Contractions
+#### Contractions/apostrophes
 
 `I'm'` → `I’m`  
 `Hers'` → `Hers’`  
@@ -61,7 +60,14 @@
 `1990's` → `1990’s`  
 `don't` → `don’t`  
 
+#### Single Quote Pairs
+Single-quoted expressions are found by looking for `'` pairs with the shortest distance between them. The replacement first selects an open quote, any intervening text and finally a close quote.
+
+`'` → `‘` or `’` depending on context
+
 *** 
 
 
 ### Double Quotes
+
+`"` → `“` or `”` depending on context
