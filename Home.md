@@ -47,7 +47,7 @@
 #### Contracted word beginnings
 > `cause`, `em`, `mid`, `midst`, `mongst`, `prentice`, `round`, `sblood`, `ssdeath`, `sfoot`, `sheart`, `shun`, `slid`, `slife`, `slight`, `snails`, `strewth`, `til`, `tis`, `twas`, `tween`, `twere`, `twill`, `twixt`, `twould`
 
-`'cause` → `’cause`
+`'cause` → `’cause`  
 `'til` → `’til`
 
 #### Contractions/apostrophes
