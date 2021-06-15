@@ -40,3 +40,28 @@
 
 
 ### Single Quotes
+
+#### ’n’ contractions
+`Fish 'n' Chips` → `Fish ’n’ Chips`
+
+#### Contracted word beginnings
+`'cause` → `’cause`
+`'til` → `’til`
+
+##### Word list
+`cause`, `em`, `mid`, `midst`, `mongst`, `prentice`, `round`, `sblood`, `ssdeath`, `sfoot`, `sheart`, `shun`, `slid`, `slife`, `slight`, `snails`, `strewth`, `til`, `tis`, `twas`, `tween`, `twere`, `twill`, `twixt`, `twould`
+
+#### Common Contractions
+
+`I'm'` → `I’m`  
+`Hers'` → `Hers’`  
+`Expo '70` → `Expo ’70`  
+`69'ers` → `69’ers`  
+`iPhone6's` → `iPhone6’s`  
+`1990's` → `1990’s`  
+`don't` → `don’t`  
+
+*** 
+
+
+### Double Quotes
