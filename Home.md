@@ -52,7 +52,7 @@
 
 #### Contractions/apostrophes
 
-`I'm'` → `I’m`  
+`I'm` → `I’m`  
 `Hers'` → `Hers’`  
 `Expo '70` → `Expo ’70`  
 `69'ers` → `69’ers`  
