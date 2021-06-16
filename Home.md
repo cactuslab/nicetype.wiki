@@ -56,6 +56,7 @@
 `Hers'` → `Hers’`  
 `Expo '70` → `Expo ’70`  
 `69'ers` → `69’ers`   
+`iPhone's` → `iPhone’s`   
 
 #### Single Quote Pairs
 Occurs following the apostrophe replacements listed above. Single-quoted expressions are recursively found by looking for `'` pairs with the shortest distance between them.
