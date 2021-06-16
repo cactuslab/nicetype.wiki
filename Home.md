@@ -55,13 +55,10 @@
 `I'm` → `I’m`  
 `Hers'` → `Hers’`  
 `Expo '70` → `Expo ’70`  
-`69'ers` → `69’ers`  
-`iPhone6's` → `iPhone6’s`  
-`1990's` → `1990’s`  
-`don't` → `don’t`  
+`69'ers` → `69’ers`   
 
 #### Single Quote Pairs
-Single-quoted expressions are found by looking for `'` pairs with the shortest distance between them. The replacement first selects an open quote, any intervening text and finally a close quote.
+Occurs following the apostrophe replacements listed above. Single-quoted expressions are recursively found by looking for `'` pairs with the shortest distance between them.
 
 `'` → `‘` or `’` depending on context
 
